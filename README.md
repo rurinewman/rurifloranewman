@@ -15,4 +15,4 @@
 | project | description |
 |----------|------------|
 | ifeelsickandidontknowwhy.com | AI-assisted-RAG symptom checker |
-| TP Attendance App | Smart attendance system for fieldwork interns |
+| NP Attendance App | Smart attendance system for Early Education interns |
